@@ -6,4 +6,4 @@ Welcome to the Cracker-AOS wiki!
 
 ## 목차
 - [1. Git Convention](https://github.com/Team-KeepGoEat/KeepGoEat-AOS/wiki/1.-Git-Convention)
-- [2. Android Coding Convention](https://github.com/Team-Cracker/KeepGoEat-AOS/wiki/2.-Android-Conding-Convention)
+- [2. Android Coding Convention](https://github.com/Team-KeepGoEat/KeepGoEat-AOS/wiki/2.-Android-Conding-Convention)
